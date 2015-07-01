@@ -1,3 +1,7 @@
+## 0. 前提条件
+[Visual Studio](https://www.microsoft.com/ja-jp/dev/default.aspx)をインストールして下さい。
+エディションはどれでも問題ありません。
+
 ## 1. 外部ライブラリのインストール
 
 ### 1.1.  MPIRのインストール
