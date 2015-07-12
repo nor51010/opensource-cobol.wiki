@@ -9,7 +9,14 @@
 |D:\osscobol\include|ヘッダーファイル|
 |D:\osscobol\lib|DLL|
 |D:\osscobol\bin|実行ファイル（コンパイラ等）|
-|D:\osscobol\share|設定ファイル（config等）|
+|D:\osscobol\share\config|設定ファイル（config等）|
+
+これらをシステムの環境変数として設定します。
+
+binを環境変数PATHに追加します。
+libを環境変数LIBに追加します。
+incを環境変数INCLUDEに追加します。
+
 
 ## 1. 外部ライブラリのインストール
 
@@ -34,7 +41,7 @@
 * 今回はx64とreleaseを選択しています。
 ![mpir_result](https://github.com/nor51010/opensource-cobol/wiki/image/mpir/mpir-result.jpg)
 
-* それぞれを所定の位置に置きます。D:\osscobol\libにmpir.dllを、D:\osscobol\includeにgmp.hを設置します。
+* それぞれを所定の位置に置きます。D:\osscobol\libにmpir.dllとmpir.libを、D:\osscobol\includeにgmp.hを設置します。
 ![mpir_lib](https://github.com/nor51010/opensource-cobol/wiki/image/mpir/mpir-lib.jpg)
 
 
@@ -61,7 +68,103 @@
 * 完了すると、DLLファイルができます。
 ![DLLファイル](https://github.com/nor51010/opensource-cobol/wiki/image/pdcurses/dll.jpg)
 
-* 先ほどのDLLファイルとヘッダーファイルを所定の場所に置きます。D:\osscobol\libにpdcurses.dllを、D:\osscobol\includeにcurses.h、curspriv.hを設置します。
-![ヘッダーファイル](https://github.com/nor51010/opensource-cobol/wiki/image/pdcurses/download.jpg)
+* 先ほどのDLLファイルとヘッダーファイルを所定の場所に置きます。D:\osscobol\libにpdcurses.dllとpdcurses.libを、D:\osscobol\includeにcurses.h、curspriv.hを設置します。
+![ヘッダーファイル](https://github.com/nor51010/opensource-cobol/wiki/image/pdcurses/header.jpg)
+
+
+## 2. opensource COBOLのインストール
+
+ここまでで、以下ディレクトリに以下ファイルが設置されています。
+
+* D:\osscobol\include
+curses.h
+curspriv.h
+gmp.h
+
+* D:\osscobol\lib
+mpir.dll
+mpir.lib
+pdcurses.dll
+pdcurses.lib
+
+ここからopensource COBOLをインストールしていきます。
+
+* githubからチェックアウトしたもの、もしくは[HP](http://www.osscons.jp/osscobol/download/)からダウンロードしたファイルを展開します。
+![ダウンロードファイル](https://github.com/nor51010/opensource-cobol/wiki/image/oscobol/download.jpg)
+
+* win32ディレクトリに移動します。
+![win32ディレクトリ](https://github.com/nor51010/opensource-cobol/wiki/image/oscobol/win32.jpg)
+
+* 今回のインストール先に合わせてdefaults.hを編集します。
+今回のインストール先に合わせて以下のようにします。
+|パス|概要|
+|---|---|
+|COB_CFLAGS|"-I D:\\osscobol\\include"|
+|COB_LIBS|"D:\\osscobol\\lib"|
+|COB_CONFIG_DIR|"D:\\osscobol\\share\\config"|
+![defaultsファイル](https://github.com/nor51010/opensource-cobol/wiki/image/oscobol/defaults.jpg)
+
+* ソリューションファイルを開き構成を選択し、すべてビルドを実行します。
+![ソリューション](https://github.com/nor51010/opensource-cobol/wiki/image/oscobol/build.jpg)
+
+* ビルドが完了します。
+![ビルド完了](https://github.com/nor51010/opensource-cobol/wiki/image/oscobol/build2.jpg)
+
+* win32\BINディレクトリにオブジェクトができあがります。
+![オブジェクト](https://github.com/nor51010/opensource-cobol/wiki/image/oscobol/obj.jpg)
+
+* 必要なファイルを設置していきます。
+
+* D:\osscobol\bin
+cobc.exe
+cobcrun.exe
+
+* D:\osscobol\include
+libcob.h
+
+* D:\osscobol\include\libcob\
+byteswap.h
+call.h
+coblocal.h
+codegen.h
+common.h
+fileio.h
+intrinsic.h
+move.h
+numeric.h
+screenio.h
+strings.h
+termio.h
+
+* D:\osscobol\lib
+vbisam.lib
+vbisam.dll
+libcob.lib
+libcob.dll
+
+* D:\osscobol\share\config
+boundary-limit.conf
+bs2000.conf
+ChangeLog
+cobol85.conf
+cobol2002.conf
+default.conf
+default-en.conf
+default-jp.conf
+ibm.conf
+jp-compat.conf
+Makefile.am
+Makefile.in
+mf.conf
+mvs.conf
+
+
+* コマンドプロンプトを立ち上げてcobcコマンドが実行できればインストールは完了です。
+![cobc](https://github.com/nor51010/opensource-cobol/wiki/image/oscobol/cmd.jpg)
+
+
+
+
+
 
 
