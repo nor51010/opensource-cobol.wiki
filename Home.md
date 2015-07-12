@@ -2,5 +2,5 @@
 
 ## Menus
 
-* [インストール](https://github.com/n-isaka/opensource-cobol/wiki/Install)
+* [インストール](https://github.com/nor51010/opensource-cobol/wiki/Install)
 * サンプル
