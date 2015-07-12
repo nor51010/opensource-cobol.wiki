@@ -57,13 +57,13 @@ incを環境変数INCLUDEに追加します。
 
 * PDCursesのwin32ディレクトリに移動して、namkeを実行します。
 ![nmake実行1](https://github.com/nor51010/opensource-cobol/wiki/image/pdcurses/biuld.jpg)
-![nmake実行2](https://github.com/nor51010/opensource-cobol/wiki/image/pdcurses/biuld2.jpg)
+![nmake実行2](https://github.com/nor51010/opensource-cobol/wiki/image/pdcurses/build2.jpg)
 
 * 64bit版のビルドをする場合、win32ディレクトリのvcwin32.mak中の/MACHINEをX64に変更します。
 ![64bit版](https://github.com/nor51010/opensource-cobol/wiki/image/pdcurses/64bit_makfile.jpg)
 
 * nmakeする際には、Visual Stdioの環境設定を64bitで行います。
-![vc64bit](https://github.com/nor51010/opensource-cobol/wiki/image/pdcurses/biuld2.jpg)
+![vc64bit](https://github.com/nor51010/opensource-cobol/wiki/image/pdcurses/vc_64bit_run.jpg)
 
 * 完了すると、DLLファイルができます。
 ![DLLファイル](https://github.com/nor51010/opensource-cobol/wiki/image/pdcurses/dll.jpg)
@@ -116,52 +116,56 @@ pdcurses.lib
 * 必要なファイルを設置していきます。
 
 * D:\osscobol\bin
-cobc.exe
-cobcrun.exe
+
+`cobc.exe`
+`cobcrun.exe`
 
 * D:\osscobol\include
-libcob.h
 
-* D:\osscobol\include\libcob\
-byteswap.h
-call.h
-coblocal.h
-codegen.h
-common.h
-fileio.h
-intrinsic.h
-move.h
-numeric.h
-screenio.h
-strings.h
-termio.h
+`libcob.h`
+
+* D:\osscobol\include\libcob
+
+`byteswap.h`
+`call.h`
+`coblocal.h`
+`codegen.h`
+`common.h`
+`fileio.h`
+`intrinsic.h`
+`move.h`
+`numeric.h`
+`screenio.h`
+`strings.h`
+`termio.h`
 
 * D:\osscobol\lib
-vbisam.lib
-vbisam.dll
-libcob.lib
-libcob.dll
+
+`vbisam.lib`
+`vbisam.dll`
+`libcob.lib`
+`libcob.dll`
 
 * D:\osscobol\share\config
-boundary-limit.conf
-bs2000.conf
-ChangeLog
-cobol85.conf
-cobol2002.conf
-default.conf
-default-en.conf
-default-jp.conf
-ibm.conf
-jp-compat.conf
-Makefile.am
-Makefile.in
-mf.conf
-mvs.conf
+
+`boundary-limit.conf`
+`bs2000.conf`
+`ChangeLog`
+`cobol85.conf`
+`cobol2002.conf`
+`default.conf`
+`default-en.conf`
+`default-jp.conf`
+`ibm.conf`
+`jp-compat.conf`
+`Makefile.am`
+`Makefile.in`
+`mf.conf`
+`mvs.conf`
 
 
 * コマンドプロンプトを立ち上げてcobcコマンドが実行できればインストールは完了です。
 ![cobc](https://github.com/nor51010/opensource-cobol/wiki/image/oscobol/cmd.jpg)
-
 
 
 
