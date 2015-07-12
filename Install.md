@@ -36,3 +36,32 @@
 
 * それぞれを所定の位置に置きます。D:\osscobol\libにmpir.dllを、D:\osscobol\includeにgmp.hを設置します。
 ![mpir_lib](https://github.com/n-isaka/opensource-cobol/wiki/image/mpir/mpir-lib.jpg)
+
+
+### 1.2.  PDcursesのインストール
+
+* [MPIR](http://pdcurses.sourceforge.net/)のページからダウンロードをします。
+
+* 圧縮ファイルの展開します。
+![ダウンロードファイル](https://github.com/n-isaka/opensource-cobol/wiki/image/pdcurses/download.jpg)
+
+* Visual Studioの開発者コマンドプロンプトを開きます。
+![開発者コマンドプロンプト](https://github.com/n-isaka/opensource-cobol/wiki/image/pdcurses/vc_run.jpg)
+
+* PDCursesのwin32ディレクトリに移動して、namkeを実行します。
+![nmake実行1](https://github.com/n-isaka/opensource-cobol/wiki/image/pdcurses/biuld.jpg)
+![nmake実行2](https://github.com/n-isaka/opensource-cobol/wiki/image/pdcurses/biuld2.jpg)
+
+* 64bit版のビルドをする場合、win32ディレクトリのvcwin32.mak中の/MACHINEをX64に変更します。
+![64bit版](https://github.com/n-isaka/opensource-cobol/wiki/image/pdcurses/64bit_makfile.jpg)
+
+* nmakeする際には、Visual Stdioの環境設定を64bitで行います。
+![vc64bit](https://github.com/n-isaka/opensource-cobol/wiki/image/pdcurses/biuld2.jpg)
+
+* 完了すると、DLLファイルができます。
+![DLLファイル](https://github.com/n-isaka/opensource-cobol/wiki/image/pdcurses/dll.jpg)
+
+* 先ほどのDLLファイルとヘッダーファイルを所定の場所に置きます。D:\osscobol\libにpdcurses.dllを、D:\osscobol\includeにcurses.h、curspriv.hを設置します。
+![ヘッダーファイル](https://github.com/n-isaka/opensource-cobol/wiki/image/pdcurses/download.jpg)
+
+
