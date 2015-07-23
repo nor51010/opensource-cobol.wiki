@@ -3,19 +3,15 @@
 エディションはどれでも問題ありません。
 
 ここでは各種ファイルの設置先は以下のパスとします。
+また、環境変数に表記があるものについては、システムの環境変数に該当のパスを追加してください。
+※実行時にバッチファイル等で設定することも可能です。
 
-|パス|概要|
-|---|---|
-|D:\osscobol\include|ヘッダーファイル|
-|D:\osscobol\lib|DLL|
-|D:\osscobol\bin|実行ファイル（コンパイラ等）|
-|D:\osscobol\share\config|設定ファイル（config等）|
-
-これらをシステムの環境変数として設定します。
-
-binを環境変数PATHに追加します。
-libを環境変数LIBに追加します。
-incを環境変数INCLUDEに追加します。
+|パス|環境変数|概要|
+|---|---|---|
+|D:\osscobol\include|INCLUDE|ヘッダーファイル|
+|D:\osscobol\lib|LIB|DLL|
+|D:\osscobol\bin|PATH|実行ファイル（コンパイラ等）|
+|D:\osscobol\share\config||設定ファイル（config等）|
 
 
 ## 1. 外部ライブラリのインストール
@@ -47,7 +43,7 @@ incを環境変数INCLUDEに追加します。
 
 ### 1.2.  PDcursesのインストール
 
-* [MPIR](http://pdcurses.sourceforge.net/)のページからダウンロードをします。
+* [PDcurses](http://pdcurses.sourceforge.net/)のページからダウンロードします。
 
 * 圧縮ファイルの展開します。
 ![ダウンロードファイル](https://github.com/nor51010/opensource-cobol/wiki/image/pdcurses/download.jpg)
@@ -97,11 +93,13 @@ pdcurses.lib
 
 * 今回のインストール先に合わせてdefaults.hを編集します。
 今回のインストール先に合わせて以下のようにします。
+
 |パス|概要|
 |---|---|
 |COB_CFLAGS|"-I D:\\osscobol\\include"|
 |COB_LIBS|"D:\\osscobol\\lib"|
 |COB_CONFIG_DIR|"D:\\osscobol\\share\\config"|
+
 ![defaultsファイル](https://github.com/nor51010/opensource-cobol/wiki/image/oscobol/defaults.jpg)
 
 * ソリューションファイルを開き構成を選択し、すべてビルドを実行します。
@@ -115,54 +113,13 @@ pdcurses.lib
 
 * 必要なファイルを設置していきます。
 
-* D:\osscobol\bin
-
-`cobc.exe`
-`cobcrun.exe`
-
-* D:\osscobol\include
-
-`libcob.h`
-
-* D:\osscobol\include\libcob
-
-`byteswap.h`
-`call.h`
-`coblocal.h`
-`codegen.h`
-`common.h`
-`fileio.h`
-`intrinsic.h`
-`move.h`
-`numeric.h`
-`screenio.h`
-`strings.h`
-`termio.h`
-
-* D:\osscobol\lib
-
-`vbisam.lib`
-`vbisam.dll`
-`libcob.lib`
-`libcob.dll`
-
-* D:\osscobol\share\config
-
-`boundary-limit.conf`
-`bs2000.conf`
-`ChangeLog`
-`cobol85.conf`
-`cobol2002.conf`
-`default.conf`
-`default-en.conf`
-`default-jp.conf`
-`ibm.conf`
-`jp-compat.conf`
-`Makefile.am`
-`Makefile.in`
-`mf.conf`
-`mvs.conf`
-
+|パス|ファイル名|
+|---|---|
+|D:\osscobol\bin|`cobc.exe`<br>`cobcrun.exe`|
+|D:\osscobol\include|`libcob.h`|
+|D:\osscobol\include\libcob|`byteswap.h`<br>`call.h`<br>`coblocal.h`<br>`codegen.h`<br>`common.h`<br>`fileio.h`<br>`intrinsic.h`<br>`move.h`<br>`numeric.h`<br>`screenio.h`<br>`strings.h`<br>`termio.h`|
+|D:\osscobol\lib|`vbisam.lib`<br>`vbisam.dll`<br>`libcob.lib`<br>`libcob.dll`|
+|D:\osscobol\share\config|`boundary-limit.conf`<br>`bs2000.conf`<br>`ChangeLog`<br>`cobol85.conf`<br>`cobol2002.conf`<br>`default.conf`<br>`default-en.conf`<br>`default-jp.conf`<br>`ibm.conf`<br>`jp-compat.conf`<br>`Makefile.am`<br>`Makefile.in`<br>`mf.conf`<br>`mvs.conf`|
 
 * コマンドプロンプトを立ち上げてcobcコマンドが実行できればインストールは完了です。
 ![cobc](https://github.com/nor51010/opensource-cobol/wiki/image/oscobol/cmd.jpg)
