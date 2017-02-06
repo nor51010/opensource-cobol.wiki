@@ -30,13 +30,9 @@
 ## 2. opensource COBOLのインストール
 
 * githubからチェックアウトしたもの、もしくはOSSコンソーシアムの[HP](http://www.osscons.jp/osscobol/download/)からダウンロードしたファイルを展開します。<BR>
-ここでは作業用ディレクトリとして`/tmp/oscobol`を作成したものとします。<BR>
+ここでは作業用ディレクトリとして`/tmp/oscobol`を作成しgitから入手します。<BR>
 `# cd /tmp/oscobol`<BR>
 `# git clone -b v1.5.1J https://github.com/opensourcecobol/opensource-cobol.git`<BR>
-または<BR>
-`# cd /tmp/oscobol`<BR>
-`# wget https://www.osscons.jp/osscobol/files/?action=cabinet_action_main_download&block_id=414&room_id=21&cabinet_id=11&file_id=380&upload_id=759`<BR>
-`# tar zxvf opensource-cobol-1.5.1J.tar.gz -C opensource-cobol`<BR>
 
 * vbisamのインストールを行います。vbisamのフォルダへ移動し、makeを行います<BR>
 `# cd opensource-cobol/vbisam`<BR>
