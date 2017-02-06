@@ -18,13 +18,13 @@
 
 ### 1.1.  GMPのインストール
 
-* yumコマンドを利用して実行します。
+* yumコマンドを利用して実行します。<BR>
 `# yum install -y gmp-devel`
 
 
 ### 1.2.  ncursesのインストール
 
-* yumコマンドを利用して実行します。
+* yumコマンドを利用して実行します。<BR>
 `# yum install -y ncurses-devel`
 
 ## 2. opensource COBOLのインストール
@@ -48,11 +48,11 @@
 `# make`<BR>
 `# make install`<BR>
 
-* 正しくmakeできたか確かめるため、テストパッケージを実行します。
+* 正しくmakeできたか確かめるため、テストパッケージを実行します。<BR>
 `# make check`<BR>
 `---(省略)---`<BR>
 
-* cobcコマンドが実行できればインストールは完了です。
+* cobcコマンドが実行できればインストールは完了です。<BR>
 `# cobc -V`<BR>
 `opensource COBOL 1.5.1J`<BR>
 `OSS Consortium's patched version of OpenCOBOL1.1(Feb.06 2009)`<BR>
