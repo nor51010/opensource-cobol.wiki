@@ -3,6 +3,7 @@
 ## 0. 前提条件
 ここでは[CentOS 7](https://www.centos.org/)を対象とします。
 パッケージ管理のコマンドはご利用のディストリビューション毎に読み替えて実行してください。
+またopensource COBOLのバージョンは1.5.1Jを対象としています。
 
 ここでは各種ファイルの設置先は以下のパスとします。
 
@@ -11,7 +12,7 @@
 |/usr/local/include|ヘッダーファイル|
 |/usr/local/lib|ライブラリファイル|
 |/usr/local/bin|実行ファイル（コンパイラ等）|
-|/usr/local/|設定ファイル（config等）|
+|/usr/local/share/opensource-cobol-1.5.1J/|設定ファイル（config等）|
 
 
 ## 1. 外部ライブラリのインストール
