@@ -36,19 +36,30 @@
 
 * vbisamのインストールを行います。vbisamのフォルダへ移動し、makeを行います<BR>
 `# cd opensource-cobol/vbisam`<BR>
+`# sh configure`<BR>
 `# make`<BR>
 `# make install`<BR>
 
 * opensource-cobolのディレクトリに戻り、opensouce-cobolのmakeを行います<BR>
+この際、vbisamを利用するよう指定します。<BR>
 `# cd ../`<BR>
+`# sh configure --with-vbisam`<BR>
 `# make`<BR>
 `# make install`<BR>
 
+* /usr/local/libにパスが通っていない可能性があるため、必要に応じてパスの設定を行います
+`# export LD_LIBRARY_PATH=/usr/local/lib`
+
 * 正しくmakeできたか確かめるため、テストパッケージを実行します。<BR>
+`# cd tests`<BR>
 `# make check`<BR>
 `---(省略)---`<BR>
+`==================`<BR>
+`All 7 tests passed`<BR>
+`==================`
 
-* cobcコマンドが実行できればインストールは完了です。<BR>
+
+* 最後にcobcコマンドが実行できればインストールは完了です。<BR>
 `# cobc -V`<BR>
 `opensource COBOL 1.5.1J`<BR>
 `OSS Consortium's patched version of OpenCOBOL1.1(Feb.06 2009)`<BR>
