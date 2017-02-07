@@ -1,10 +1,11 @@
 #Windows版インストール手順
 
 ## 0. 前提条件
-[Visual Studio](https://www.microsoft.com/ja-jp/dev/default.aspx)をインストールして下さい。
-エディションはどれでも問題ありません。
+opensource COBOLのWindows版ではコンパイラに[Visual Studio](https://www.microsoft.com/ja-jp/dev/default.aspx)に含まれるCLコンパイラを利用しています。
+そのため、まずはを[Visual Studio](https://www.microsoft.com/ja-jp/dev/default.aspx)インストールして下さい。
+エディションに関しては各自の必要に応じて選択をして下さい。
 
-ここでは各種ファイルの設置先は以下のパスとします。
+ここでは各種ファイルの設置先は以下のパスとして説明します。ご自身の環境に合わせて読み替えてください。
 また、環境変数に表記があるものについては、システムの環境変数に該当のパスを追加してください。
 ※実行時にバッチファイル等で設定することも可能です。
 
@@ -72,12 +73,12 @@
 
 ## 2. opensource COBOLのインストール
 
-ここまでで、以下ディレクトリに以下ファイルが設置されています。
+ここまでで、以下ディレクトリに以下ファイルが設置されています。<BR>
 
-* D:\osscobol\include
-curses.h
-curspriv.h
-gmp.h
+|ディレクトリ|ファイル|
+|\3.D:\osscobol\include|curses.h|
+|curspriv.h|
+|gmp.h|
 
 * D:\osscobol\lib
 mpir.dll
