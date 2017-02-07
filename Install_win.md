@@ -40,9 +40,16 @@ opensource COBOLのWindows版ではコンパイラに[Visual Studio](https://www
 * 今回はx64とreleaseを選択しています。
 ![mpir_result](https://github.com/nor51010/opensource-cobol/wiki/image/mpir/mpir-result.jpg)
 
-* それぞれを所定の位置に置きます。D:\osscobol\libにmpir.dllとmpir.libを、D:\osscobol\includeにgmp.hを設置します。
+* それぞれを所定の位置に置きます。D:\osscobol\libにmpir.dllとmpir.libを、D:\osscobol\includeにgmp.hを設置します。これでmpirのビルドは完了です。
 ![mpir_lib](https://github.com/nor51010/opensource-cobol/wiki/image/mpir/mpir-lib.jpg)
 
+* 以下のディレクトリに必要なファイルがあることを確認してください。
+    * D:\osscobol\include
+        * gmp.h
+
+    * D:\osscobol\lib
+        * mpir.dll
+        * mpir.lib
 
 ### 1.2.  PDcursesのインストール
 
@@ -66,25 +73,36 @@ opensource COBOLのWindows版ではコンパイラに[Visual Studio](https://www
 
 * 完了すると、DLLファイルができます。
 ![DLLファイル](https://github.com/nor51010/opensource-cobol/wiki/image/pdcurses/dll.jpg)
-
-* 先ほどのDLLファイルとヘッダーファイルを所定の場所に置きます。D:\osscobol\libにpdcurses.dllとpdcurses.libを、D:\osscobol\includeにcurses.h、curspriv.hを設置します。
 ![ヘッダーファイル](https://github.com/nor51010/opensource-cobol/wiki/image/pdcurses/header.jpg)
+
+* 先ほどのDLLファイルとヘッダーファイルを所定の場所に置きます。D:\osscobol\libにpdcurses.dllとpdcurses.libを、D:\osscobol\includeにcurses.h、curspriv.hを設置します。これでPDCursesのビルドは完了です。
+
+
+* 以下のディレクトリに必要なファイルがあることを確認してください。
+    * D:\osscobol\include
+        * curses.h
+        * curspriv.h
+
+    * D:\osscobol\lib
+        * pdcurses.dll
+        * pdcurses.lib
+
 
 
 ## 2. opensource COBOLのインストール
 
 ここまでで、以下ディレクトリに以下ファイルが設置されています。<BR>
 
-|ディレクトリ|ファイル|
-|\3.D:\osscobol\include|curses.h|
-|curspriv.h|
-|gmp.h|
+* D:\osscobol\include
+    * curses.h
+    * curspriv.h
+    * gmp.h
 
 * D:\osscobol\lib
-mpir.dll
-mpir.lib
-pdcurses.dll
-pdcurses.lib
+    * mpir.dll
+    * mpir.lib
+    * pdcurses.dll
+    * pdcurses.lib
 
 ここからopensource COBOLをインストールしていきます。
 
