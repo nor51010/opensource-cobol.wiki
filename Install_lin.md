@@ -48,7 +48,7 @@
 `# make`<BR>
 `# make install`<BR>
 
-* /usr/local/libにパスが通っていない可能性があるため、必要に応じてパスの設定を行います
+* /usr/local/libにパスが通っていない可能性があるため、必要に応じてパスの設定を行います<BR>
 `# export LD_LIBRARY_PATH=/usr/local/lib`
 
 * 正しくmakeできたか確かめるため、テストパッケージを実行します。<BR>
